@@ -1,0 +1,6 @@
+services:
+###> doctrine/doctrine-bundle ###
+  database:
+    ports:
+###< doctrine/doctrine-bundle ###
+

@@ -1,0 +1,10 @@
+{% extends "emails/base.text.twig" %}
+
+{% block content %}
+    Hallo {{ user.firstName }},
+    Bedankt dat u een account heeft aangemaakt voor de LEgo library app. Vul onderstaande code in de app om uw account
+    te activeren en in te loggen:
+    {{ tokenCode }}
+
+    Nadat u uw account heeft geactiveerd, kunt u de service gebruiken.
+{% endblock %}

@@ -1,0 +1,7 @@
+framework:
+    mailer:
+        dsn: '%env(MAILER_DSN)%'
+        envelope:
+            sender: 'info@verzeilberg.nl'
+        headers:
+            from: 'info <noreply@verzeilberg.nl>'
